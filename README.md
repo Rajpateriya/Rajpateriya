@@ -37,7 +37,7 @@ Passionate about solving real-world engineering problems, writing clean and main
 
 
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1gZrr_C6LdXfaVUJke3o6ZyrskDPnT_ls/view](https://drive.google.com/file/d/1gZrr_C6LdXfaVUJke3o6ZyrskDPnT_ls/view)
+- 📄 Know about my experiences [(https://drive.google.com/file/d/1gZrr_C6LdXfaVUJke3o6ZyrskDPnT_ls/view)](https://drive.google.com/file/d/1wooMgH-QlbrCQHUT73JhjYf90qOVDUhy/view)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
