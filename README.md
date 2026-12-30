@@ -1,14 +1,41 @@
-<h1 align="center">👋 Hey there, fellow code adventurer!🚀 I'm Raj Pateriya 😎</h1>
-<h3 align="center">A passionate MERN stack developer</h3>
-<img align="right" alt="Coding" width="400" src="https://img.freepik.com/fotos-premium/mascote-de-programador-de-computador-para-uma-arte-de-linha-de-logotipo-de-empresa-generative-ai_934475-5808.jpg">
+# 👋 Hey there! I'm Raj Pateriya 🚀
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rajpateriya&label=Profile%20views&color=0e75b6&style=flat" alt="rajpateriya" /> </p>
+### Backend & Full Stack Developer | Building Scalable Backend Systems
 
-- 🌱 I’m currently learning **DSA , Nodejs**
+<img align="right" alt="Coding" width="350" src="https://img.freepik.com/fotos-premium/mascote-de-programador-de-computador-para-uma-arte-de-linha-de-logotipo-de-empresa-generative-ai_934475-5808.jpg" />
 
-- 💬 Ask me about **DSA & Nodejs**
+I'm a Software Engineer at **Bajaj Finserv**, passionate about designing and building scalable, reliable, and high-performance backend systems.
 
-- 📫 How to reach me **pateriyaraj52@gmail.com** 
+- 💼 Currently working at **Bajaj Finserv**
+- 💻 Experienced in **Backend & Full Stack Development**
+- ⚙️ Working with **Node.js, NestJS, Python & FastAPI**
+- 🌐 Building applications using **React.js, JavaScript & TypeScript**
+- 🔧 Exploring **Microservices, Kafka, Redis & System Design**
+- ☁️ Experience with **Azure, Docker & Kubernetes**
+- 💬 Ask me about **Backend Development, Node.js, NestJS, Python & REST APIs**
+- 📫 Reach me at **pateriyaraj52@gmail.com**
+
+### 🛠️ Tech Stack
+
+**Languages:** JavaScript, TypeScript, Python, Java, SQL
+
+**Backend:** Node.js, NestJS, Express.js, FastAPI, REST APIs
+
+**Frontend:** React.js, HTML, CSS
+
+**Databases & Messaging:** MySQL, MongoDB, Redis, Kafka
+
+**Cloud & DevOps:** Microsoft Azure, Docker, Kubernetes, Git, GitHub
+
+**Architecture:** Microservices, System Design, API Development
+
+---
+
+### 🚀 Always Learning & Building
+
+Passionate about solving real-world engineering problems, writing clean and maintainable code, and continuously growing as a software engineer.
+
+
 
 - 📄 Know about my experiences [https://drive.google.com/file/d/1gZrr_C6LdXfaVUJke3o6ZyrskDPnT_ls/view](https://drive.google.com/file/d/1gZrr_C6LdXfaVUJke3o6ZyrskDPnT_ls/view)
 
